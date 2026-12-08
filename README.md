@@ -24,4 +24,5 @@ brew install contextguard
 | Package | Type | Description | Version |
 | :--- | :--- | :--- | :--- |
 | [`coredeck`](Casks/coredeck.rb) | Cask | Apple Silicon HUD & remote Linux/VPS telemetry companion | `2.2.0` |
+| [`beskar-tv-remote`](Casks/beskar-tv-remote.rb) | Cask | Native macOS Menu Bar Apple TV remote & `beskar-tv` CLI | `1.0.0` |
 | [`contextguard`](Formula/contextguard.rb) | Formula | Zero-dependency linter for AI context repos, Markdown graphs & OPSEC | `0.2.1` |
